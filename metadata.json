@@ -1,0 +1,6 @@
+{
+  "name": "ChatBuddy",
+  "description": "A real-time classmate messaging web app with private and group chats, online presence, read receipts, starred messages, and in-chat search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
